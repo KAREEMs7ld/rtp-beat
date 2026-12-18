@@ -1,0 +1,27 @@
+name: RTP
+version: 1.0.0
+main: dev.rtp.RTPPlugin
+api-version: '1.21'
+description: Random teleport with a GUI, restricted to chosen Multiverse worlds
+softdepend: [Multiverse-Core]
+
+commands:
+  rtp:
+    description: Open the random teleport menu
+    usage: /rtp [overworld|nether|end|reload]
+    aliases: [randomteleport]
+    permission: rtp.use
+
+permissions:
+  rtp.use:
+    description: Use /rtp
+    default: true
+  rtp.admin:
+    description: Reload the RTP config
+    default: op
+  rtp.bypass.world:
+    description: Use /rtp in any world, even if it is not in allowed-worlds
+    default: false
+  rtp.bypass.commands:
+    description: Use the restricted commands (shop, ah, ec...) in any world
+    default: false
